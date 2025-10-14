@@ -1,31 +1,72 @@
 Library Management System
-This is a full-stack library management system built for a technical assessment. It includes features for managing books, members, and user roles, as well as a complete transaction workflow for issuing and returning books.
 
-Features Implemented
-Authentication & Authorization: Secure login system with role-based access control (Admin vs. User) using NextAuth.js.
-Maintenance Module (Admin only):
-Add, Update, and View Books
-Add, Update, and View Memberships
-Add and View System Users (with password hashing)
-Transactions Module:
+A full-stack Library Management System built for a technical assessment. This system allows management of books, members, and user roles, along with a complete workflow for issuing and returning books.
+
+Features
+Authentication & Authorization
+
+Secure login system using NextAuth.js.
+
+Role-based access control (Admin vs User).
+
+Maintenance Module (Admin only)
+
+Add, update, and view books.
+
+Add, update, and view memberships.
+
+Add and view system users with password hashing (bcryptjs).
+
+Transactions Module
+
 Public book search functionality.
+
 Secure workflow for issuing a book to a member.
-Workflow for returning a book, including automated fine calculation for overdue items.
-Reports Module (Admin only):
-A report to view all currently overdue books.
+
+Book return workflow, including automated fine calculation for overdue items.
+
+Reports Module (Admin only)
+
+View all currently overdue books.
+
 Technology Stack
+
 Framework: Next.js (App Router)
+
 Database: MongoDB with Mongoose
+
 Authentication: NextAuth.js
+
 Password Hashing: bcryptjs
+
 Styling: Tailwind CSS
-How to Run Locally
+
+Getting Started
+Prerequisites
+
+Node.js installed
+
+MongoDB running locally or a MongoDB URI
+
+Installation
+
 Clone the repository:
+
 git clone [your-repo-url]
 cd library-management-system
+
+
 Install dependencies:
+
 npm install
-Set up environment variables: Create a .env.local file in the root of the project and add the necessary variables based on the .env.example file.
+
+
+Set up environment variables:
+
+Create a .env.local file in the root directory.
+
+Add all necessary variables based on .env.example.
+
 Run the development server:
-npm run dev
-The application will be available at http://localhost:3000.
+
+npm ru
