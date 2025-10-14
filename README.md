@@ -37,7 +37,7 @@ A **full-stack Library Management System** built for a technical assessment. Thi
 ### Installation
 1. Clone the repository:  
    ```bash
-   git clone [your-repo-url]
+   git clone https://github.com/RajatRajput2005/library-management-system
    cd library-management-system
 Install dependencies:
 
